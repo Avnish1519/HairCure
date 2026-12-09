@@ -1,0 +1,499 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0248CBA02F9A0A5C002281FF /* Auth in Frameworks */ = {isa = PBXBuildFile; productRef = 0248CB9F2F9A0A5C002281FF /* Auth */; };
+		0248CBA22F9A0A5C002281FF /* Functions in Frameworks */ = {isa = PBXBuildFile; productRef = 0248CBA12F9A0A5C002281FF /* Functions */; };
+		0248CBA42F9A0A5C002281FF /* Storage in Frameworks */ = {isa = PBXBuildFile; productRef = 0248CBA32F9A0A5C002281FF /* Storage */; };
+		0248CBA62F9A0A5C002281FF /* Supabase in Frameworks */ = {isa = PBXBuildFile; productRef = 0248CBA52F9A0A5C002281FF /* Supabase */; };
+		02747EFD2FDFBC3C0079BC19 /* GoogleSignIn in Frameworks */ = {isa = PBXBuildFile; productRef = 02747EFC2FDFBC3C0079BC19 /* GoogleSignIn */; };
+		02747EFF2FDFBC3C0079BC19 /* GoogleSignInSwift in Frameworks */ = {isa = PBXBuildFile; productRef = 02747EFE2FDFBC3C0079BC19 /* GoogleSignInSwift */; };
+		0276CC722FEBEDE000058259 /* Lottie in Frameworks */ = {isa = PBXBuildFile; productRef = 0276CC712FEBEDE000058259 /* Lottie */; };
+		02F6FDA72FE526A500FA88DF /* SwiftSMTP in Frameworks */ = {isa = PBXBuildFile; productRef = 02F6FDA62FE526A500FA88DF /* SwiftSMTP */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		026D77732F7E4E590097864C /* HairCure.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = HairCure.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		02B089E02F9B4402009D22C9 /* Exceptions for "HairCure" folder in "HairCure" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				.gitignore,
+				Config.xcconfig,
+				Config.xcconfig.example,
+				HairCure.entitlements,
+				Info.plist,
+			);
+			target = 026D77722F7E4E590097864C /* HairCure */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		026D77752F7E4E590097864C /* HairCure */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				02B089E02F9B4402009D22C9 /* Exceptions for "HairCure" folder in "HairCure" target */,
+			);
+			path = HairCure;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		026D77702F7E4E590097864C /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				02747EFD2FDFBC3C0079BC19 /* GoogleSignIn in Frameworks */,
+				0248CBA62F9A0A5C002281FF /* Supabase in Frameworks */,
+				0248CBA42F9A0A5C002281FF /* Storage in Frameworks */,
+				02747EFF2FDFBC3C0079BC19 /* GoogleSignInSwift in Frameworks */,
+				0248CBA22F9A0A5C002281FF /* Functions in Frameworks */,
+				02F6FDA72FE526A500FA88DF /* SwiftSMTP in Frameworks */,
+				0248CBA02F9A0A5C002281FF /* Auth in Frameworks */,
+				0276CC722FEBEDE000058259 /* Lottie in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0248CB9D2F9A0A10002281FF /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		026D776A2F7E4E590097864C = {
+			isa = PBXGroup;
+			children = (
+				026D77752F7E4E590097864C /* HairCure */,
+				0248CB9D2F9A0A10002281FF /* Frameworks */,
+				026D77742F7E4E590097864C /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		026D77742F7E4E590097864C /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				026D77732F7E4E590097864C /* HairCure.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		026D77722F7E4E590097864C /* HairCure */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 026D777E2F7E4E5A0097864C /* Build configuration list for PBXNativeTarget "HairCure" */;
+			buildPhases = (
+				026D776F2F7E4E590097864C /* Sources */,
+				026D77702F7E4E590097864C /* Frameworks */,
+				026D77712F7E4E590097864C /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				026D77752F7E4E590097864C /* HairCure */,
+			);
+			name = HairCure;
+			packageProductDependencies = (
+				0248CB9F2F9A0A5C002281FF /* Auth */,
+				0248CBA12F9A0A5C002281FF /* Functions */,
+				0248CBA32F9A0A5C002281FF /* Storage */,
+				0248CBA52F9A0A5C002281FF /* Supabase */,
+				02747EFC2FDFBC3C0079BC19 /* GoogleSignIn */,
+				02747EFE2FDFBC3C0079BC19 /* GoogleSignInSwift */,
+				02F6FDA62FE526A500FA88DF /* SwiftSMTP */,
+				0276CC712FEBEDE000058259 /* Lottie */,
+			);
+			productName = HairCure;
+			productReference = 026D77732F7E4E590097864C /* HairCure.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		026D776B2F7E4E590097864C /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2640;
+				LastUpgradeCheck = 2650;
+				TargetAttributes = {
+					026D77722F7E4E590097864C = {
+						CreatedOnToolsVersion = 26.4;
+					};
+				};
+			};
+			buildConfigurationList = 026D776E2F7E4E590097864C /* Build configuration list for PBXProject "HairCure" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 026D776A2F7E4E590097864C;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				0248CB9E2F9A0A5C002281FF /* XCRemoteSwiftPackageReference "supabase-swift" */,
+				02747EFB2FDFBC3C0079BC19 /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */,
+				02F6FDA52FE526A500FA88DF /* XCRemoteSwiftPackageReference "swift-smtp" */,
+				0276CC702FEBEDE000058259 /* XCRemoteSwiftPackageReference "lottie-spm" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 026D77742F7E4E590097864C /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				026D77722F7E4E590097864C /* HairCure */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		026D77712F7E4E590097864C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		026D776F2F7E4E590097864C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		026D777C2F7E4E5A0097864C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReferenceAnchor = 026D77752F7E4E590097864C /* HairCure */;
+			baseConfigurationReferenceRelativePath = Config.xcconfig;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		026D777D2F7E4E5A0097864C /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReferenceAnchor = 026D77752F7E4E590097864C /* HairCure */;
+			baseConfigurationReferenceRelativePath = Config.xcconfig;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		026D777F2F7E4E5A0097864C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReferenceAnchor = 026D77752F7E4E590097864C /* HairCure */;
+			baseConfigurationReferenceRelativePath = Config.xcconfig;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = HairCure/HairCure.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 73B8W4ZN6V;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = HairCure/Info.plist;
+				INFOPLIST_KEY_NSCameraUsageDescription = "We need camera access to scan product ingredient lists and analyze compatibility with your scalp.";
+				INFOPLIST_KEY_NSHealthClinicalHealthRecordsShareUsageDescription = "We want to track your health stats.";
+				INFOPLIST_KEY_NSHealthShareUsageDescription = "This app reads your water intake and sleep data to display hydration and wellness insights.";
+				INFOPLIST_KEY_NSHealthUpdateUsageDescription = "This app writes water intake data to the Health app to track your hydration.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.guogavnish.hairCare;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		026D77802F7E4E5A0097864C /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReferenceAnchor = 026D77752F7E4E590097864C /* HairCure */;
+			baseConfigurationReferenceRelativePath = Config.xcconfig;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = HairCure/HairCure.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 73B8W4ZN6V;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = HairCure/Info.plist;
+				INFOPLIST_KEY_NSCameraUsageDescription = "We need camera access to scan product ingredient lists and analyze compatibility with your scalp.";
+				INFOPLIST_KEY_NSHealthClinicalHealthRecordsShareUsageDescription = "We want to track your health stats.";
+				INFOPLIST_KEY_NSHealthShareUsageDescription = "This app reads your water intake and sleep data to display hydration and wellness insights.";
+				INFOPLIST_KEY_NSHealthUpdateUsageDescription = "This app writes water intake data to the Health app to track your hydration.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.guogavnish.hairCare;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		026D776E2F7E4E590097864C /* Build configuration list for PBXProject "HairCure" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				026D777C2F7E4E5A0097864C /* Debug */,
+				026D777D2F7E4E5A0097864C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		026D777E2F7E4E5A0097864C /* Build configuration list for PBXNativeTarget "HairCure" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				026D777F2F7E4E5A0097864C /* Debug */,
+				026D77802F7E4E5A0097864C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		0248CB9E2F9A0A5C002281FF /* XCRemoteSwiftPackageReference "supabase-swift" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/supabase/supabase-swift";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 2.5.1;
+			};
+		};
+		02747EFB2FDFBC3C0079BC19 /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/google/GoogleSignIn-iOS";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 9.1.0;
+			};
+		};
+		0276CC702FEBEDE000058259 /* XCRemoteSwiftPackageReference "lottie-spm" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/airbnb/lottie-spm.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 4.6.1;
+			};
+		};
+		02F6FDA52FE526A500FA88DF /* XCRemoteSwiftPackageReference "swift-smtp" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/sersoft-gmbh/swift-smtp.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 2.17.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		0248CB9F2F9A0A5C002281FF /* Auth */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 0248CB9E2F9A0A5C002281FF /* XCRemoteSwiftPackageReference "supabase-swift" */;
+			productName = Auth;
+		};
+		0248CBA12F9A0A5C002281FF /* Functions */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 0248CB9E2F9A0A5C002281FF /* XCRemoteSwiftPackageReference "supabase-swift" */;
+			productName = Functions;
+		};
+		0248CBA32F9A0A5C002281FF /* Storage */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 0248CB9E2F9A0A5C002281FF /* XCRemoteSwiftPackageReference "supabase-swift" */;
+			productName = Storage;
+		};
+		0248CBA52F9A0A5C002281FF /* Supabase */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 0248CB9E2F9A0A5C002281FF /* XCRemoteSwiftPackageReference "supabase-swift" */;
+			productName = Supabase;
+		};
+		02747EFC2FDFBC3C0079BC19 /* GoogleSignIn */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 02747EFB2FDFBC3C0079BC19 /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */;
+			productName = GoogleSignIn;
+		};
+		02747EFE2FDFBC3C0079BC19 /* GoogleSignInSwift */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 02747EFB2FDFBC3C0079BC19 /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */;
+			productName = GoogleSignInSwift;
+		};
+		0276CC712FEBEDE000058259 /* Lottie */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 0276CC702FEBEDE000058259 /* XCRemoteSwiftPackageReference "lottie-spm" */;
+			productName = Lottie;
+		};
+		02F6FDA62FE526A500FA88DF /* SwiftSMTP */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 02F6FDA52FE526A500FA88DF /* XCRemoteSwiftPackageReference "swift-smtp" */;
+			productName = SwiftSMTP;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 026D776B2F7E4E590097864C /* Project object */;
+}
